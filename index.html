@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe — HTML, CSS &amp; JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Tic Tac Toe</h1>
+      <p class="subtitle">Built with HTML, CSS &amp; JavaScript</p>
+    </header>
+
+    <section class="toolbar" aria-label="Game options">
+      <div class="segmented" role="group" aria-label="Select mode">
+        <button id="btn-mode-ai" class="seg-btn is-active" type="button">Vs AI</button>
+        <button id="btn-mode-pvp" class="seg-btn" type="button">2 Players</button>
+      </div>
+      <select id="select-difficulty" class="difficulty-select" aria-label="AI difficulty">
+        <option value="unbeatable" selected>Unbeatable AI</option>
+        <option value="easy">Casual AI</option>
+      </select>
+    </section>
+
+    <section class="scores" aria-label="Scoreboard">
+      <div class="score-box score-x">
+        <span class="score-label">Player X</span>
+        <span id="score-x" class="score-value">0</span>
+      </div>
+      <div class="score-box score-draw">
+        <span class="score-label">Draws</span>
+        <span id="score-draw" class="score-value">0</span>
+      </div>
+      <div class="score-box score-o">
+        <span id="label-o" class="score-label">AI (O)</span>
+        <span id="score-o" class="score-value">0</span>
+      </div>
+    </section>
+
+    <p id="status-banner" class="status-banner" role="status" aria-live="polite">
+      Player X's turn
+    </p>
+
+    <div id="game-board" class="board" role="grid" aria-label="Tic Tac Toe 3 by 3 board">
+      <button class="tile" type="button" data-cell="0" aria-label="Row 1 Column 1"></button>
+      <button class="tile" type="button" data-cell="1" aria-label="Row 1 Column 2"></button>
+      <button class="tile" type="button" data-cell="2" aria-label="Row 1 Column 3"></button>
+      <button class="tile" type="button" data-cell="3" aria-label="Row 2 Column 1"></button>
+      <button class="tile" type="button" data-cell="4" aria-label="Row 2 Column 2"></button>
+      <button class="tile" type="button" data-cell="5" aria-label="Row 2 Column 3"></button>
+      <button class="tile" type="button" data-cell="6" aria-label="Row 3 Column 1"></button>
+      <button class="tile" type="button" data-cell="7" aria-label="Row 3 Column 2"></button>
+      <button class="tile" type="button" data-cell="8" aria-label="Row 3 Column 3"></button>
+    </div>
+
+    <div class="footer-actions">
+      <button id="btn-new-round" class="action-btn primary" type="button">New Round</button>
+      <button id="btn-reset-scores" class="action-btn secondary" type="button">Reset Scores</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
